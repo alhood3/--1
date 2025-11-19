@@ -1,1 +1,24 @@
+from pathlib import Path
+html_content = """
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>روابطك المجمّعة</title>
+    <style>
+        body { font-family: sans-serif; padding: 30px; }
+        a { display: block; margin: 15px 0; font-size: 20px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>روابطك</h1>
+    <a href="https://photos.google.com/share/AF1QipMTEyJjpfTZpf3osnP7szX_oTAWlBIZafpce8j6pP7FHocmecpXmIRJxDD4MAeuiQ?key=VGJGWENyTERRTXN5X2VBWEhEejZSSzR4NC10S2d3" target="_blank">📸 رابط Google Photos</a>
+    <a href="https://youtu.be/rTGPtnQwiko?si=V5qJCZO-fVwuWkQh" target="_blank">🎥 رابط YouTube الأول</a>
+    <a href="https://youtu.be/bQifs5Uc9Fg?si=-nIfEOvLjyd6HQrZ" target="_blank">🎥 رابط YouTube الثاني</a>
+</body>
+</html>
+"""
 
+path = Path("/mnt/data/links.html")
+path.write_text(html_content, encoding="utf-8")
+path
